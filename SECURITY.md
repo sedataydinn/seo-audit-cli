@@ -4,7 +4,7 @@ The latest 0.1.x release is supported. Security fixes take priority over new
 checks. Dependency and resource-limit changes require regression tests.
 
 Report vulnerabilities through GitHub's **Report a vulnerability** feature
-for `forceuplabs/seo-audit-cli` once its maintainers enable private reporting.
+for `sedataydinn/seo-audit-cli` once its maintainers enable private reporting.
 Until that channel is available, contact a maintainer privately through their
 published GitHub profile. Do not put exploit details or sensitive URLs in a
 public issue. Include the version, minimal synthetic reproduction, impact,
