@@ -1,0 +1,10 @@
+{
+  "boolbase@1.0.0": {
+    "file": "boolbase-LICENSE.txt",
+    "source": "https://github.com/fb55/boolbase/blob/be0bcd8a4e917a0a5895e95b523fbbed05a64871/LICENSE"
+  },
+  "@nodable/entities@3.1.0": {
+    "file": "nodable-entities-LICENSE.txt",
+    "source": "https://github.com/nodable/val-parsers/blob/4fe544c219e52cb6e302c43a88824a8333babe3e/LICENSE"
+  }
+}
